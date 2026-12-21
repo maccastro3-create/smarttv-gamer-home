@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_root</item>
+        <item name="android:colorPrimary">#107C10</item>
+        <item name="android:colorAccent">#4ADE80</item>
+        <item name="android:textColorPrimary">#F8FAFC</item>
+        <item name="android:textColorSecondary">#CBD5E1</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
